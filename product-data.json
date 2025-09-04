@@ -1,0 +1,36 @@
+{
+  "record": {
+    "products": [
+      {
+        "sku": "PROD-001",
+        "name": "Strawberry & Rosemary",
+        "price": 25.99,
+        "description": "Fruit and herbal calm in equal measure — for those 3 p.m. emotional emails."
+      },
+      {
+        "sku": "PROD-002",
+        "name": "Meyer Lemon & Bay Leaf",
+        "price": 89.99,
+        "description": "A clarified take on clarity — for steady focus and a clear head."
+      },
+      {
+        "sku": "PROD-003",
+        "name": "Blueberry & Mint Leaf",
+        "price": 199.99,
+        "description": "A calm blend to keep your gut on good terms with the rest of your day."
+      },
+      {
+        "sku": "PROD-004",
+        "name": "Grapefruit & Thyme",
+        "price": 49.99,
+        "description": "Bright citrus and herbal lift, formulated to help you stay sharp — not wired."
+      }
+    ]
+  },
+  "metadata": {
+    "id": "68b94142ae596e708fe1fdd8",
+    "private": false,
+    "createdAt": "2025-09-04T07:35:30.041Z",
+    "name": "productsDetailsV2"
+  }
+}
